@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Курси програмування</title>
-
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
@@ -17,7 +17,7 @@
     <div class="courses">
 
         <div class="course">
-            <img src="" alt="Python">
+            <img src="{{ url_for('static', filename='images/html.png') }}" alt="Python">
             <h2>Програмування</h2>
             <p>Технологія: Python</p>
             <p>Рівень: Середній</p>
@@ -25,7 +25,7 @@
         </div>
 
         <div class="course">
-            <img src="" alt="HTML">
+            <img src="{{ url_for('static', filename='images/python.png') }}" alt="HTML">
             <h2>Верстка</h2>
             <p>Технологія: HTML / CSS</p>
             <p>Рівень: Середній</p>
@@ -33,7 +33,7 @@
         </div>
 
         <div class="course">
-            <img src="" alt="SQL">
+            <img src="{{ url_for('static', filename='images/sql.png') }}" alt="SQL">
             <h2>Бази даних</h2>
             <p>Технологія: SQL</p>
             <p>Рівень: Початковий</p>
